@@ -265,7 +265,7 @@ class TrainConfig:
     # Base directory for config assets (e.g., norm stats).
     assets_base_dir: str = "./assets"
     # Base directory for checkpoints.
-    checkpoint_base_dir: str = "./checkpoints"
+    checkpoint_base_dir: str = "/data2/junjie_data/weights/behavior_submission/checkpoint_1"
 
     # Random seed that will be used by random generators during training.
     seed: int | None = None

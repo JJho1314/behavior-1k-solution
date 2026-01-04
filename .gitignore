@@ -11,3 +11,6 @@ assets/
 .DS_Store
 *_old.py
 *_backup.py
+eval_logs*
+src/b1k_solution.egg-info
+BEHAVIOR-1K/
